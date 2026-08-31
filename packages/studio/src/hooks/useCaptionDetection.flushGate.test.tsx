@@ -8,7 +8,7 @@ import type { useCaptionSync } from "../captions/hooks/useCaptionSync";
 
 (globalThis as unknown as { IS_REACT_ACT_ENVIRONMENT: boolean }).IS_REACT_ACT_ENVIRONMENT = true;
 
-// projectId: null keeps this to the composition-switch flush effect only —
+// projectId: null keeps this to the composition-switch flush effect only,
 // the caption-activation effect bails immediately without a project id, so
 // no iframe/DOM mocking is needed for it.
 function mountDetection(initialCompPath: string | null) {
